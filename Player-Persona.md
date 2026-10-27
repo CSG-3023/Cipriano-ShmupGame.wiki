@@ -1,39 +1,41 @@
-# 👥 Puzzle Game - Player Persona
+# 👥 
+# SHMUP Game - Player Persona
 <table>
 <tr>
   <td rowspan="3" colspan="2">
-    <h4 style="border:none;">Name: Ethan Riddle</h4>
+    <h4 style="border:none;">Name: Ivette Archer</h4>
     <img
-      width="1000"
+      width="400px"
       height="auto"
-      alt="Ethan Riddle Player Persona"
-      src="https://github.com/user-attachments/assets/b2160f9b-5a0b-4b59-8fd8-e6550f9acdab">
+      alt="Ivette Archer Player Persona"
+      src="https://github.com/CSG-3023/GDC-ShmupGame/blob/main/imgs/gct_ivette%20Archer_PlayerPersona_ShmupGame.png">
   </td>
   <td colspan="2">
-    <strong>Age:</strong> 10<br>
-    <strong>Education:</strong> Elementary School Student<br>
-    <strong>Location:</strong> Astoria, Oregon<br>
+    <strong>Age:</strong> 13<br>
+    <strong>Education:</strong> Middle School Student<br>
+    <strong>Location:</strong> Atlanta, Georgia <br>
     <strong>Occupation:</strong> Student<br>
-    <strong>Primary Device:</strong> Computer / Chromebook
+    <strong>Primary Devices:</strong> Nintendo Switch / PC
   </td>
   <td colspan="2">
     <strong>Favorite Games:</strong>
     <ul>
-      <li><em>Minecraft</em></li>
-      <li><em>Portal 2</em></li>
-      <li><em>The Legend of Zelda: Link's Awakening</em></li>
+      <li><em>Splatoon 3</em></li>
+      <li><em>Fortnite</em></li>
+      <li><em>Overwatch 2</em></li>
     </ul>
   </td>
+</tr>
 <tr>
   <td colspan="4">
-    <strong>About Ethan</strong>
-    <p>Ethan enjoys figuring things out through experimentation. He likes testing objects, discovering how they interact, and solving puzzles whose solutions become clear once he understands the system. He enjoys the satisfaction of finding a clever solution and does not mind failure when he can quickly try again.</p>
+    <strong>About Ivette</strong>
+    <p>Ivette loves energetic games filled with color, movement, and exciting action. She enjoys covering the arena in ink in <em>Splatoon 3</em>, experimenting with different weapons, and finding clever ways to outmaneuver opponents. She also plays <em>Fortnite</em> and <em>Overwatch</em> with her older brother and dad, where she learns strategies by watching how they play and working together as a team. She likes games that let her express her personality while giving her new skills to master.</p>
   </td>
 </tr>
 <tr>
   <td colspan="4">
     <strong>Gaming Habits</strong>
-    <p>Usually plays for 20–45 minutes after school or on weekends. Prefers simple controls, clear goals, and gradually increasing difficulty. Often experiments before reading instructions and enjoys retrying puzzles to find solutions.</p>
+    <p>Often spends an hour or two gaming after homework or on weekends, switching between her Nintendo Switch and PC. Enjoys playing online with family, practicing favorite game modes, customizing characters, and trying new strategies. When a game catches her attention, she will replay challenging sections to improve her performance, but she expects each session to offer something exciting or new.</p>
   </td>
 </tr>
 
@@ -41,43 +43,44 @@
   <td colspan="3">
     <strong>Gamer Motivations:</strong>
     <ul>
+      <li><strong>Action: Excitement</strong></li>
       <li><strong>Mastery: Challenge</strong></li>
-      <li><strong>Mastery: Strategy</strong></li>
-      <li><strong>Creativity: Discovery</strong></li>
-      <li><strong>Achievement: Completion</strong></li>
+      <li><strong>Creativity: Expression</strong></li>
+      <li><strong>Social: Community</strong></li>
     </ul>
   </td>
   <td colspan="3">
-    <strong>Needs and Expectations:</strong>
+   <strong>Needs and Expectations:</strong>
     <ul>
-      <li>Gradually increasing puzzle difficulty.</li>
-      <li>Puzzles that require planning and understanding object interactions.</li>
-      <li>Interactive physics that encourage experimentation and unexpected solutions.</li>
-      <li>Clear progression and satisfying puzzle completion.</li>
+      <li>Simple, responsive controls for moving and shooting.</li>
+      <li>Colorful visuals that make the player and enemies easy to recognize.</li>
+      <li>Enemies that provide targets to shoot and hazards to avoid.</li>
+      <li>Clear feedback when shots hit enemies or the player takes damage.</li>
+      <li>A score counter that rewards successful hits.</li>
     </ul>
   </td>
 </tr>
 
 <tr>
   <td colspan="3">
-    <strong>Frustrations:</strong>
+<strong>Frustrations:</strong>
     <ul>
-      <li>Puzzles that require guessing the intended solution.</li>
-      <li>Limited feedback when experimenting with objects.</li>
-      <li>Punishment for trying incorrect solutions.</li>
-      <li>Confusing controls or interactions.</li>
-      <li>Repetitive puzzles that do not introduce anything new.</li>
+      <li>Movement or shooting that feels difficult to control.</li>
+      <li>Enemies or projectiles that are hard to see.</li>
+      <li>Not knowing when the player or an enemy has been hit.</li>
+      <li>Being hit without understanding what happened.</li>
     </ul>
   </td>
 
   <td colspan="3">
-    <strong>Accessibility Needs:</strong>
+<strong>Accessibility Needs:</strong>
     <ul>
-      <li>Clear visual and audio feedback for interactive objects and puzzle actions.</li>
-      <li>Simple, consistent controls and readable instructions.</li>
-      <li>Enough time to observe, experiment, and think without requiring rapid reactions.</li>
-      <li>Forgiving mistakes with quick retries and minimal penalties.</li>
+      <li>Simple, consistent movement and shooting controls.</li>
+      <li>Clear visual separation between the player, enemies, and projectiles.</li>
+      <li>Visible feedback for hits, damage, and score changes.</li>
+      <li>Instructions that explain the controls and objective.</li>
     </ul>
+  </td>
   </td>
 </tr>
 
@@ -86,30 +89,28 @@
 <strong>Player Experience Goals:</strong>
 <ul>
   <li>
-    Players will experiment with objects and discover how their physical
-    properties can be used to solve puzzles.
+    Players will use responsive controls to move, aim, and shoot while reacting to enemy attacks.
     <ul>
-      <li>Experimentation = <strong>Discovery</strong></li>
-      <li>Physical properties = <strong>Strategy</strong></li>
+      <li>Responsive controls = <strong>Mastery</strong></li>
+      <li>Reacting to attacks = <strong>Challenge</strong></li>
     </ul>
   </li>
   <li>
-    Players will solve increasingly difficult puzzles by applying what they
-    have learned.
+    Players will quickly understand their status during combat by checking clear indicators for health, score, and damage.
     <ul>
-      <li>Increasing difficulty = <strong>Challenge</strong></li>
-      <li>Applying what they learned = <strong>Strategy</strong></li>
+      <li>Understanding player status = <strong>Mastery</strong></li>
+      <li>Making informed decisions = <strong>Strategy</strong></li>
     </ul>
   </li>
   <li>
-    Players will experience satisfaction from discovering clever solutions
-    and completing puzzles.
+    Players will use environmental objects creatively to take cover and avoid incoming projectiles.
     <ul>
-      <li>Clever solutions = <strong>Discovery</strong></li>
-      <li>Completing puzzles = <strong>Completion</strong></li>
+      <li>Finding creative ways to take cover = <strong>Creativity</strong></li>
+      <li>Avoiding enemy attacks = <strong>Challenge</strong></li>
     </ul>
   </li>
 </ul>
+
   </td>
 </tr>
-</table>
+</table>![alt](url)
