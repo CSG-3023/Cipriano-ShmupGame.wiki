@@ -1,86 +1,86 @@
-# 📝 Puzzle Game - Game Brief
+# 📝 SHMUP Game - Game Brief
 
 > [!Note]
 > This Game Brief is an extension of the **[Concept Document](Concept-Document)**. Review the Concept Document and **[Player Persona(s)](Player-Persona)** before beginning development.
 
 ## Game Level Requirements
 
-The prototype consists of **one playable level** designed to demonstrate the core puzzle mechanic and provide approximately **30 seconds of playable puzzle gameplay**.
+The prototype consists of **one playable level** designed around a timed survival run that provides approximately **1–2 minutes of fast-paced arcade gameplay**.
 
 The level will:
 
-* Introduce the central puzzle mechanic through gameplay.
-* Provide opportunities for **experimentation and discovery**.
-* Require the player to apply what they learn to solve the puzzle.
-* Include interactive objects or environmental elements that respond meaningfully to player actions.
-* Provide clear feedback about the results of player actions.
-* Provide a clear completion state when the puzzle is solved.
-* Allow unsuccessful attempts to be retried without unnecessary punishment.
-* Establish a clear beginning and end to the gameplay experience.
-
-The puzzle should reward **understanding and application of the game's systems** rather than guessing a predetermined sequence of actions.
+* Introduce responsive player movement, directional shooting, and tactical cover positioning.
+* Feature a **2-Minute Round Timer** that counts down to victory during active play.
+* Present waves of enemies with distinct attack and movement patterns.
+* Provide interactive pickups (health, ammo) to reward positioning and resource management.
+* Feature physical environmental cover that blocks or absorbs incoming projectiles.
+* Display high-contrast HUD feedback for score, high score, remaining time, player health, and ammo levels.
+* Track and persist the **High Score** across playthroughs.
+* Establish clear completion states: **Victory** (surviving until the timer reaches 0:00) or **Defeat** (player health reaches zero before time expires).
+* Transition to an End Scene displaying final score performance alongside the saved High Score.
 
 ## Game Objects
 
-The level will contain interactive objects and systems that support the central puzzle mechanic.
+The level will contain interactive objects and systems that support the core action gameplay loop.
 
-| Object Type           | Purpose                                                                                   |
-|-----------------------|-------------------------------------------------------------------------------------------|
-| Player                | Provides movement and interaction with the game environment.                              |
-| Interactive Objects   | Respond to player actions or interactions.                                                |
-| Physics Objects       | Use Rigidbody interactions, collisions, or forces as part of puzzle solutions.            |
-| Environmental Objects | Provide obstacles, boundaries, triggers, or other puzzle interactions.                    |
-| Puzzle Elements       | Contribute to puzzle progression and provide the conditions required to solve the puzzle. |
-| Puzzle Manager        | Monitors puzzle conditions and determines when the puzzle has been completed.             |
+| Object Type | Purpose |
+|---|---|
+| Player | Provides responsive movement, shooting capabilities, health tracking, and collision detection. |
+| Projectiles | Spawn from an object pool and move in the firing direction. Player and enemy projectiles interact with other objects through collision or trigger detection. |
+| Enemies | Spawn periodically, move along defined trajectories, fire projectiles, and award points when destroyed. |
+| Pickups / Interactables | Restore player health or replenish ammunition when collected by the player. |
+| Environmental Cover | Uses physics and collisions to block, absorb, or deflect incoming player and enemy fire. |
+| Game Manager | Manages the round timer, calculates score, updates and persists the High Score, tracks player state, and triggers scene transitions. |
+| UI / HUD Manager | Communicates with game systems to display live score, high score, countdown timer, health bar, ammo count, and hit feedback. |
 
-Specific objects, behaviors, and visual presentation remain **TBD** and will be determined during development.
+Specific objects, behaviors, and visual presentation may be adapted to support the game's premise, theme, and intended player experience, provided all required mechanics and technical systems are implemented.
 
 ## Game Controls
 
-The game will use the provided **player controller** and **Unity New Input System**.
+The game will utilize the provided **Player Controller** framework using the **Unity New Input System**.
 
-| Action              | Input                           |
-| ------------------- | ------------------------------- |
-| Move                | **WASD**                        |
-| Camera              | **Mouse**                       |
-| Physics Interaction | **Player movement / collision** |
+| Action | Input |
+|---|---|
+| Move | **WASD** / **Arrow Keys** / **Left Stick** |
+| Fire Projectile | **Spacebar** / **Left Mouse Click** / **South Gamepad Button** |
+| Pause / Menu | **Escape** / **P** |
 
-Controls should remain simple and consistent, with interactions clearly communicated to the player.
+Controls must feel immediate and responsive, with player movement constrained within the screen boundaries.
 
 ## Game Flow
 
 ### Scene Flow
 
-The game will consist of three scenes:
+The project consists of three distinct scenes:
 
-| Scene         | Purpose                                                                                                                 |
-| ------------- | ----------------------------------------------------------------------------------------------------------------------- |
-| **Main Menu** | Provides access to Level 01. The Main Menu will be provided as a package and must be included in the project.           |
-| **Level 01**  | Contains the playable physics-based puzzle experience.                                                                  |
-| **End Scene** | Communicates successful completion of the puzzle and provides an option to return to the Main Menu or restart Level 01. |
+| Scene | Purpose |
+|---|---|
+| **Main Menu** | Provides game start options, control instructions, and displays the current overall High Score. The Main Menu is provided as a package and must be included in the project. |
+| **Level 01** | Contains the 2-minute timed playable SHMUP action run. |
+| **End Scene** | Displays the final round score, saved High Score, whether a new High Score was set, the game outcome (Victory / Defeat), and options to restart or return to the Main Menu. |
 
 > [!Note]
 > The **Main Menu** will be provided as a package. Its design and functionality are outside the scope of this Game Design Challenge.
 
 ### Gameplay Flow
 
-1. **Explore:** The player enters Level 01 and explores the environment to understand the available objects and space.
-2. **Experiment:** The player interacts with physics-based objects and experiments with different actions.
-3. **Observe:** The player observes how objects and systems respond to their actions.
-4. **Discover:** The player identifies relationships between objects and begins to understand the puzzle's underlying system.
-5. **Solve:** The player applies what they have learned to satisfy the puzzle conditions.
-6. **Complete:** The Puzzle Manager detects that the required conditions have been met and transitions the game to the End Scene.
-
+1. **Deploy:** The player enters Level 01 with full health, initial ammunition, and a running 2-minute round timer.
+2. **Engage & Dodge:** Enemies spawn through the Object Pooler. The player navigates the play area, dodges attacks, and fires back to build their score.
+3. **Take Cover:** The player uses environmental physics obstacles to block incoming projectile attacks.
+4. **Resupply:** The player collects health and ammunition pickups spawned by destroyed enemies or periodic timers.
+5. **Score & Survive:** The player defeats enemy waves to build their score while managing health before time expires.
+6. **Resolve:** The Game Manager detects the timer reaching zero (Victory) or player health reaching zero (Defeat), updates the High Score record, and transitions to the End Scene.
 
 ## Technical Requirements
 
 The prototype will demonstrate the following technical systems:
 
-| System              | Requirement                                                                          |
-| ------------------- | ------------------------------------------------------------------------------------ |
-| Player Controller   | Provided player controller using the Unity New Input System.                         |
-| Puzzle Mechanic     | A central mechanic that supports experimentation and problem-solving.                |
-| Physics             | Rigidbody interactions, collisions, or triggers used meaningfully within the puzzle. |
-| Interactive Objects | Objects that respond to player actions or interactions with other objects.           |
-| Modular Components  | At least **two original reusable modular components** with specific functionality.   |
-| Behavioral Classes  | At least **two behavioral classes** defining functionality for specific gam          |
+| System | Requirement |
+|---|---|
+| Player Controller | Provided player controller using the Unity New Input System with constrained movement boundaries. |
+| Object Pooling System | At least one reusable Object Pooler for efficiently spawning and reusing projectiles and enemies. |
+| Physics & Cover | Rigidbody collisions and triggers used to handle projectile impacts, cover interactions, and pickup triggers. |
+| High Score Persistence | Save and load system (e.g., `PlayerPrefs.GetInt("HighScore")`) to track and compare top performance across game sessions. |
+| Modular Components | At least **two original reusable modular components** that provide specific functionality and can be attached to different game objects (e.g., `HealthComponent`, `MoveTowardsTarget`, `TrackTarget`). |
+| Behavioral Classes | At least **two behavioral classes** defining unique entities (e.g., `Enemy`, `Projectile`, `PlayerCharacter`). |
+| Event-Driven Architecture | Game Manager and UI communicate via C# delegates or events to maintain decoupled code. |
