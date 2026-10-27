@@ -70,17 +70,3 @@ The project consists of three distinct scenes:
 4. **Resupply:** The player collects health and ammunition pickups spawned by destroyed enemies or periodic timers.
 5. **Score & Survive:** The player defeats enemy waves to build their score while managing health before time expires.
 6. **Resolve:** The Game Manager detects the timer reaching zero (Victory) or player health reaching zero (Defeat), updates the High Score record, and transitions to the End Scene.
-
-## Technical Requirements
-
-The prototype will demonstrate the following technical systems:
-
-| System | Requirement |
-|---|---|
-| Player Controller | Provided player controller using the Unity New Input System with constrained movement boundaries. |
-| Object Pooling System | At least one reusable Object Pooler for efficiently spawning and reusing projectiles and enemies. |
-| Physics & Cover | Rigidbody collisions and triggers used to handle projectile impacts, cover interactions, and pickup triggers. |
-| High Score Persistence | Save and load system (e.g., `PlayerPrefs.GetInt("HighScore")`) to track and compare top performance across game sessions. |
-| Modular Components | At least **two original reusable modular components** that provide specific functionality and can be attached to different game objects (e.g., `HealthComponent`, `MoveTowardsTarget`, `TrackTarget`). |
-| Behavioral Classes | At least **two behavioral classes** defining unique entities (e.g., `Enemy`, `Projectile`, `PlayerCharacter`). |
-| Event-Driven Architecture | Game Manager and UI communicate via C# delegates or events to maintain decoupled code. |
