@@ -14,10 +14,10 @@
 | **License / Usage Rights** | [MIT](https://github.com/ProfessorAkram/SimpleUnityHierarchyFolder/blob/main/LICENSE) |
 | **Intended Use** | Organize and visually group GameObjects in the Unity Editor Hierarchy. |
 | **Status** | In use / approved for project use |
-| **Team Member Responsible** | Project developer / Unity technical lead |
-| **Date Added / Updated** | Record the date the package was added to the project and the most recent update. |
-| **Version Number** | Record the package version or Git commit used in the project. |
-| **Dependencies** | Unity Editor; verify any additional package dependencies in the repository. |
+| **Team Member Responsible** | NA |
+| **Date Added / Updated** | Fall 2026 |
+| **Version Number** | [v1.0.2](https://github.com/ProfessorAkram/SimpleUnityHierarchyFolder/releases/tag/v1.0.2) |
+| **Dependencies** | NA |
 | **Approval Status** | Confirmed for use in the project. |
 | **Notes** | Used to maintain a consistent, readable scene hierarchy. This is an editor organization tool, not a runtime game asset. |
 
