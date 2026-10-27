@@ -1,52 +1,49 @@
-# 💡 Puzzle Game - Concept Doc
+# 💡 SHMUP Game - Concept Doc
 
 ## Executive Summary
 
 ### 📄 Overview
 
-* **Title:** _Untitled_ Puzzle Game
-* **Genre / Style:** Casual Arcade / Puzzle
+* **Title:** _Untitled_ SHMUP Game
+* **Genre / Style:** Casual Arcade / Shoot ’em Up (SHMUP)
 * **Platform(s):** Web (Unity WebGL)
-* **Target Audience:** Ages 8–14, motivated by mastery, challenge, discovery, and clever problem-solving.
+* **Target Audience:** Ages 10–14 (ESRB E10+), motivated by excitement, challenge, expression, and mastery.
 
 ### Vision Statement
-
-_Untitled_ Puzzle Game invites players to learn through experimentation, discover how interactive systems work, and overcome challenges through clever problem-solving. Players should feel curious as they explore possibilities and experience satisfying **“Aha!” moments** when their ideas lead to unexpected solutions.
+_Untitled SHMUP_ Game challenges players to stay focused, adapt under pressure, and build confidence through skillful play. Players should feel a growing sense of accomplishment as they overcome increasingly difficult encounters and improve their performance.
 
 ### Razor Statement
 
-Puzzle Adventure is a casual physics-puzzle game where players experiment with interactive objects, discover how the world responds to their actions, and use what they learn to solve increasingly challenging puzzles. Can you experiment, discover, and find a clever way forward?
+_Untitled_ SHMUP Game is a vibrant, fast-paced shoot ’em up where players dodge attacks, destroy enemies, and use environmental cover to survive and earn a high score. **Move smart. Shoot straight. Stay alive!**
 
 ## Target Audience
 
-**Audience:** Players ages 8–14 who enjoy casual puzzle and arcade experiences that allow them to experiment, overcome challenges, and discover clever solutions.
+**Audience:** Players ages 10–14 who enjoy vibrant, fast-paced action and arcade games (*Splatoon*, *Fortnite*) that offer engaging movement, clear visual feedback, and quick sessions of skill building.
 
-**Player Type:** Curious, mastery-oriented players who enjoy learning how systems work, testing ideas, and refining their approach until they find a solution.
+**Player Type:** Energetic, mastery-oriented, and expressive players who enjoy mastering mechanics, overcoming challenges, and discovering clever ways to defeat obstacles.
 
 **Player Experience Goals (PX Goals):**
 
-* **Curiosity:** Encourage players to investigate objects and discover how the game world responds to their actions.
-* **Experimentation:** Give players opportunities to test ideas, make mistakes, and try different approaches.
-* **Discovery:** Allow players to learn how the game's systems work through observation and cause-and-effect.
-* **Cleverness:** Create satisfying **“Aha!” moments** when players recognize how different elements can work together.
-* **Progression:** Give players a clear sense of accomplishment as they solve puzzles and advance through the game.
+* **Mastery:** Provide sharp, responsive movement and shooting controls that give players tight control over their actions.
+* **Challenge:** Present clear, readable enemy projectile patterns and hazards that test reaction time and positioning.
+* **Strategy:** Offer real-time visual feedback (health, score, hit indicators) so players can evaluate their status and make quick tactical decisions.
+* **Creativity:** Include destructible or solid environmental objects and cover that players can use strategically to block incoming attacks.
+* **Excitement:** Deliver high-contrast, colorful visual hit effects and score increases that create immediate, satisfying feedback for successful actions.
 
 ## Core Game Concept
 
 ### Game Objective
 
-Players solve physics-based puzzles by interacting with objects and environmental elements. They must experiment with different actions, observe the results, and use what they discover to develop solutions.
+Players control a ship or character navigating a continuously scrolling environment or arena. They must survive enemy waves, dodge incoming attacks, use environmental cover strategically, and maximize their score over 1–2 minutes of intense gameplay.
 
 ### Gameplay Loop (High-Level)
 
-* **Explore** – Observe the environment and identify interactive objects and potential relationships.
-* **Experiment** – Interact with objects and test different ideas.
-* **Observe** – Watch how objects and environmental elements respond to player actions.
-* **Discover** – Learn how the game's physics and interaction systems work.
-* **Solve** – Apply what has been learned to overcome the puzzle.
-* **Refine** – Try new approaches when an attempt does not work.
-* **Progress** – Use knowledge from previous puzzles to approach new challenges.
-
+* **Navigate** – Move responsively around the screen to avoid hazards and align shots.
+* **Cover** – Position behind environmental objects to block incoming enemy fire.
+* **Engage** – Fire colorful, stylized projectiles to destroy incoming enemy units.
+* **Observe** – Track health, score, and amo, high-contrast HUD feedback.
+* **React** – Adjust position and strategy when cover breaks or new enemy formations appear.
+* **Master** – Optimize movement and shooting to build higher scores and clear waves efficiently.
 
 ## Creative Direction
 
@@ -63,9 +60,4 @@ Players solve physics-based puzzles by interacting with objects and environmenta
 
 ### Art Style
 
-**TBD — Low-poly or otherwise optimized for WebGL performance.**
-
-
-
-
-
+**TBD**
