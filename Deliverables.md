@@ -6,6 +6,6 @@ This page tracks the required deliverables for the current production milestone.
 
 | Milestone | Target |
 |---|---|
-| Prototype (Draft) | Approximately 1–2 minutes of playable gameplay |
+| Prototype | Approximately 1–2 minutes of playable gameplay |
 | Timeline | 2 Weeks |
 | Primary Goal | Demonstrate the core gameplay loop and intended player experience through functional SHMUP mechanics, a playable WebGL build, and completed project documentation. |
