@@ -21,8 +21,6 @@
 | **Approval Status** | Confirmed for use in the project. |
 | **Notes** | Used to maintain a consistent, readable scene hierarchy. This is an editor organization tool, not a runtime game asset. |
 
-**Citation:** Professor Akram. *SimpleUnityHierarchyFolder* [software repository]. GitHub. https://github.com/ProfessorAkram/SimpleUnityHierarchyFolder
-
 ---
 
 
