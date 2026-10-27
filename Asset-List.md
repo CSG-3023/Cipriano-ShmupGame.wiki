@@ -1,4 +1,4 @@
-# 🗂️ Puzzle Game - Asset List
+# 🗂️ Shmup Game - Asset List
 
 ## Unity Packages
 
