@@ -1,5 +1,4 @@
-# 👥 
-# SHMUP Game - Player Persona
+# 👥 SHMUP Game - Player Persona
 <table>
 <tr>
   <td rowspan="3" colspan="2">
@@ -113,4 +112,4 @@
 
   </td>
 </tr>
-</table>![alt](url)
+</table>
