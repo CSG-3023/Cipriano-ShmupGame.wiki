@@ -1,4 +1,4 @@
-# 🗃️ Puzzle Game - Project Organization
+# 🗃️ Project Organization
 
 The project uses an **asset-based folder structure** for game assets and a **namespace-based structure** for scripts. Follow the structure below when adding new project content.
 
@@ -38,11 +38,16 @@ Scripts are organized by the `CSG` namespace, component category, and individual
 ```text
 Scripts/
 └── CSG/
-    ├── Behaviors/
+    ├── Control/
+    │   ├── Player/ 
+    │       └── [Component].cs
+    ├── Detection/
     │   └── [Component].cs
-    ├── Physics/
-    │   └── [Component].cs
-    └── General/
+    ├── Transformation /
+    │   ├── Movement/ 
+    │   │   └── [Component].cs
+    │   ├── Locomotion/ 
+    │       └── [Component].cs
+    └── Utility/
         └── [Component].cs
 ```
-- `General/` contains shared or general-purpose components that do not fit into a more specific category.
