@@ -11,7 +11,7 @@
 #
 
 #### 🏗️ Technical Design
-- [Technical Brief](Tech-Brief)
+- [Technical Brief](Technical-Brief)
 - [Class Diagram](Class-Diagram)
 
 #
