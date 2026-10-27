@@ -3,23 +3,25 @@
 ## Unity Packages
 
 | Name | Details |
-|--------|-------------|
-| **Asset File Name** | First Person + Third Person | Character Controllers|
-| **Asset Image** | ![Unity Starter Asset](https://assetstorev1-prd-cdn.unity3d.com/package-screenshot/936546ef-14bb-419d-b14a-e1356951c68f.webp) |
-| **Asset Type** |  Package  |
-| **Format** | Unity Pacakage |
-| **Source / Origin** | Unity  |
-| **Creator / Composer** | Unity |
-| **URL / Reference** | [Link to external asset or repository](http://assetstore.unity.com/packages/3d/characters/first-person-third-person-character-controllers-196526?srsltid=AU7gw4XjFD9A7bd0SZg4WeRIRC_JSfOzuiY_ipZiLdFNbZBYX54vb3cR) |
-| **License / Usage Rights** | Non standard EULA |
-| **Intended Use** | Player controller for the game |
-| **Status** | Final |
-| **Team Member Responsible** |NA |
-| **Date Added / Updated** | 10-19-26 |
-| **Version Number** | 2.0.1 |
-| **Dependencies** | Cinemachine package |
-| **Approval Status** | approved |
-| **Notes** | |
+|---|---|
+| **Asset File Name** | `SimpleUnityHierarchyFolder` |
+| **Asset Image** | ![Simple Unity Hierarchy Folder](https://github.com/ProfessorAkram/SimpleUnityHierarchyFolder/raw/main/imgs/unity-hierarchyFolder-hierarchy.png) |
+| **Asset Type** | Package / Unity Editor Plugin |
+| **Format** | Unity package source files (C# scripts and associated Unity files, as applicable). |
+| **Source / Origin** | Created in-house; publicly hosted on GitHub. |
+| **Creator / Composer** | Akram Taghavi-Burris |
+| **URL / Reference** | [SimpleUnityHierarchyFolder — GitHub Repository](https://github.com/ProfessorAkram/SimpleUnityHierarchyFolder) |
+| **License / Usage Rights** | [MIT](https://github.com/ProfessorAkram/SimpleUnityHierarchyFolder/blob/main/LICENSE) |
+| **Intended Use** | Organize and visually group GameObjects in the Unity Editor Hierarchy. |
+| **Status** | In use / approved for project use |
+| **Team Member Responsible** | Project developer / Unity technical lead |
+| **Date Added / Updated** | Record the date the package was added to the project and the most recent update. |
+| **Version Number** | Record the package version or Git commit used in the project. |
+| **Dependencies** | Unity Editor; verify any additional package dependencies in the repository. |
+| **Approval Status** | Confirmed for use in the project. |
+| **Notes** | Used to maintain a consistent, readable scene hierarchy. This is an editor organization tool, not a runtime game asset. |
+
+**Citation:** Professor Akram. *SimpleUnityHierarchyFolder* [software repository]. GitHub. https://github.com/ProfessorAkram/SimpleUnityHierarchyFolder
 
 ---
 
