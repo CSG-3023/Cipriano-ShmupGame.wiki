@@ -17,7 +17,7 @@ The game should include these connected gameplay systems:
 
 Use the following tools to develop, test, and manage the project.
 
-- **Unity 6.3.6f1:** Game engine
+- **Unity 6.3.22f1:** Game engine
 - **Universal Render Pipeline (URP):** Rendering pipeline
 - **C#:** Gameplay programming and reusable components
 - **Git:** Version control and project collaboration
@@ -40,8 +40,6 @@ Install or use the following software, packages, and provided resources.
 ### Unity Packages & Provided Resources
 
 - **Unity New Input System:** Required for player input.
-- **Unity UI or UI Toolkit:** Use either framework to implement the user interface.
-- **Provided Player Controller:** Use the supplied controller, which is built with the Unity New Input System and includes movement boundaries.
 - **[Simple Hierarchy Folders](https://github.com/ProfessorAkram/SimpleUnityHierarchyFolder):** Use to organize assets, prefabs, and scripts in the Unity Hierarchy.
 
 ---
@@ -139,15 +137,3 @@ The prototype must demonstrate the following gameplay systems and programming te
 | **Event-Driven Architecture** | Use C# delegates or events to communicate between the Game Manager and UI, reducing direct dependencies between systems. |
 
 The required systems should work together to support the playable prototype. Focus on functional gameplay, clear organization, and reusable code rather than unnecessary complexity.
-
----
-
-## WebGL Testing
-
-Before submitting the prototype:
-
-- Test the published WebGL build in a desktop browser.
-- Verify that movement, shooting, collisions, pickups, and game outcomes work correctly.
-- Confirm that the HUD is readable at the target resolution.
-- Check that the game maintains responsive performance during enemy waves.
-- Verify that the high score persists between game sessions.
