@@ -82,21 +82,20 @@ Small fixes or changes that are part of an existing body of work should remain o
 
 ## Commit Naming Convention
 
-Commits record individual changes made to the project. Think of each commit as a saved checkpoint in the development process that documents what changed and preserves a history of the project's progress.
+Commits record individual changes made to the project. Think of each commit as a saved checkpoint in the development process that documents what was changed and preserves a history of the project's progress.
 
-Use an **action verb** followed by a short description of the change. Commit messages should clearly communicate what was added, changed, fixed, or removed.
+Use a **past-tense action verb** followed by a short description of the change. Commit messages should clearly communicate what was added, changed, fixed, or removed.
 
 Use the format: `verb: description`
 
 | Verb | Purpose | Example |
 |---|---|---|
-| `add:` | Introduce new functionality or content | `add: player movement` |
-| `fix:` | Correct a bug or unexpected behavior | `fix: incorrect jump input` |
-| `update:` | Modify or improve existing functionality | `update: player movement speed` |
-| `remove:` | Delete functionality, content, or files | `remove: unused movement script` |
-| `refactor:` | Restructure code without changing behavior | `refactor: movement calculations` |
-| `document:` | Add or update documentation | `document: player controller settings` |
-| `test:` | Add or modify tests | `test: ground detection` |
-| `configure:` | Modify project settings or configuration | `configure: input system package` |
-
+| `added:` | Introduced new functionality or content | `added: player movement` |
+| `fixed:` | Corrected a bug or unexpected behavior | `fixed: incorrect jump input` |
+| `updated:` | Modified or improved existing functionality | `updated: player movement speed` |
+| `removed:` | Deleted functionality, content, or files | `removed: unused movement script` |
+| `refactored:` | Restructured code without changing behavior | `refactored: movement calculations` |
+| `documented:` | Added or updated documentation | `documented: player controller settings` |
+| `tested:` | Added or modified tests | `tested: ground detection` |
+| `configured:` | Modified project settings or configuration | `configured: input system package` |
 
