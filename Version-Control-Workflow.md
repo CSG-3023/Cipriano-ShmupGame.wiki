@@ -65,29 +65,38 @@ Once merged, the completed work becomes part of the main project.
 
 ## Branch Guidelines
 
-Branches organize larger **bodies of work**. Use a branch type followed by a short, descriptive name.
+Branches organize related development work into separate workspaces, keeping changes grouped by feature, bug, experiment, or project milestone. Think of a branch as a folder that contains the work associated with a particular part of the project.
+
+Use a branch type prefix followed by a short, descriptive **noun or noun phrase** identifying the specific subject of the work.
 
 | Type | Purpose | Example |
 |---|---|---|
-| `feat/` | New feature or system | `feat/player-controller` |
-| `fix/` | Significant fix requiring its own branch | `fix/puzzle-reset` |
-| `refactor/` | Significant restructuring | `refactor/project-structure` |
-| `test/` | Experimental or isolated testing | `test/new-input-system` |
-| `release/` | Release or milestone preparation | `release/prototype-rapid` |
+| `feature/` | Develop a new feature, capability, or system | `feature/player-controller` |
+| `bug/` | Address a specific bug or issue | `bug/puzzle-reset` |
+| `experiment/` | Explore an idea or alternative implementation | `experiment/new-input-system` |
+| `refactor/` | Restructure an existing system or project architecture | `refactor/project-structure` |
+| `release/` | Prepare the project for a milestone or release | `release/prototype-rapid` |
 
 Small fixes or changes that are part of an existing body of work should remain on that branch rather than creating a new branch.
 
+
 ## Commit Naming Convention
 
-Commits document **individual changes** within a branch.
+Commits record individual changes made to the project. Think of each commit as a saved checkpoint in the development process that documents what changed and preserves a history of the project's progress.
 
-Each commit message should follow this format: `type: description.`
+Use an **action verb** followed by a short description of the change. Commit messages should clearly communicate what was added, changed, fixed, or removed.
 
-| Type | Purpose | Example |
+Use the format: `verb: description`
+
+| Verb | Purpose | Example |
 |---|---|---|
-| `feat:` | Add a feature or capability | `feat: add player movement` |
-| `fix:` | Correct a bug or behavior | `fix: correct jump input` |
-| `refactor:` | Restructure code without changing behavior | `refactor: simplify movement calculation` |
-| `docs:` | Add or update documentation | `docs: add asset list` |
-| `test:` | Add or modify tests | `test: add movement tests` |
-| `chore:` | Project maintenance or configuration | `chore: update Unity package` |
+| `add:` | Introduce new functionality or content | `add: player movement` |
+| `fix:` | Correct a bug or unexpected behavior | `fix: incorrect jump input` |
+| `update:` | Modify or improve existing functionality | `update: player movement speed` |
+| `remove:` | Delete functionality, content, or files | `remove: unused movement script` |
+| `refactor:` | Restructure code without changing behavior | `refactor: movement calculations` |
+| `document:` | Add or update documentation | `document: player controller settings` |
+| `test:` | Add or modify tests | `test: ground detection` |
+| `configure:` | Modify project settings or configuration | `configure: input system package` |
+
+
