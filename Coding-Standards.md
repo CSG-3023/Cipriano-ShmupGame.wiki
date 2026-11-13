@@ -56,22 +56,39 @@ Use descriptive names and established naming patterns when they accurately repre
 ---
 
 ## 🛠️ Coding & Documentation Standards
+Maintain consistent coding, naming, and documentation practices throughout development. 
+Keep all code readable, maintainable, and organized around clearly defined responsibilities.
 
-To simulate a professional studio workflow, we will maintain consistent coding, naming, and documentation.
+| Area | Expectations |
+|---|---|
+| **Code Standards** | Adhere to the course C# coding standards. |
+| **Code Structure** | Follow the Single Responsibility Principle (SRP). Each class and method should have one clear purpose and responsibility. |
+| **Code Readability** | Write clear, readable code using meaningful names, consistent formatting, and straightforward logic. Avoid unnecessarily complex solutions. |
+| **Class Size** | Keep classes at a manageable size. As a general guideline, aim for approximately 300–500 lines per class. If a class exceeds this range, consider refactoring it into multiple classes with clearly defined responsibilities. This is a guideline, not a strict limit. |
+| **Method Size** | Keep methods focused and manageable. If a method becomes excessively long or difficult to follow, consider breaking it into smaller methods, each with a clear purpose. |
+| **Magic Numbers** | Avoid magic numbers. Define numeric values as named variables, properties, or constants when they represent a value or calculation. |
+| **Script Template** | Use the CSG script template for all new scripts. |
+| **Documentation Comments** | Every class must include a documentation comment describing its purpose. Fields and properties should be documented as appropriate. |
+| **Method Documentation** | Every public method must include an XML documentation comment explaining its purpose and use. |
+| **Inline Comments** | Add comments to clarify non-obvious logic. Comments should explain why something is done when the code itself does not make it clear. |
+| **Component Design** | Modular components should provide focused, reusable functionality with a clearly defined responsibility. |
+| **Behavioral Design** | Behavioral classes should define game-specific functionality and coordinate components when appropriate. |
+| **Version Control** | Use GitHub throughout development to track and manage project changes. |
+| **Branches** | Use separate working branches to organize development work. Follow the project branch naming conventions. |
+| **Commits** | Use meaningful commit messages that describe the changes made. Follow the project commit message conventions. |
+| **Testing** | Test functionality throughout development, including normal use cases and edge cases. Resolve known issues before merging completed work. |
+| **Merging** | Submit completed work through a Pull Request. Test and review changes before merging them into the `main` branch. |
 
-| Area                       | Expectations                                                                                                                            |
-| -------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
-| **Code Standards**         | Adhere to the course C# coding standards.                                                                                               |
-| **Code Structure**         | Each class and method should follow the Single Responsibility Principle and have one clear purpose.                                     |
-| **Magic Numbers**          | Avoid magic numbers. Define numeric values as named variables, properties, or constants when they represent a value or calculation.     |
-| **Script Template**        | Use the CSG script template for all new scripts.                                                                                        |
-| **Documentation Comments** | Every class must include a documentation comment describing its purpose. All fields and properties should be documented as appropriate. |
-| **Method Documentation**   | Every public method must include an XML documentation comment explaining its purpose and use.                                           |
-| **Inline Comments**        | Add comments to clarify non-obvious logic.                                                                                              |
-| **Component Design**       | Modular components should provide reusable functionality with a clear responsibility.                                                   |
-| **Behavioral Design**      | Behavioral classes should define game-specific functionality and coordinate components when appropriate.                                |
-| **Version Control**        | Use GitHub throughout development.                                                                                                      |
-| **Branches**               | Create separate branches for major features, such as `feature/puzzle-logic` or `feature/door-behavior`.                                 |
-| **Commits**                | Use meaningful commit messages.                                                                                                         |
-| **Merging**                | Test completed features before merging them into the `main` branch.                                                                     |
+--- 
 
+## 🧩 SOLID Design Principles
+
+SOLID is a set of five object-oriented design principles that help create maintainable, reusable, and flexible code. Apply these principles when designing classes, components, and systems.
+
+| Principle | Description | Implementation |
+|---|---|---|
+| **`S`ingle Responsibility Principle (SRP)** | A class should have one clear responsibility. | Separate unrelated functionality into different classes. For example, a `Health` component should manage health, while a `HealthBar` component handles its visual representation. |
+| **`O`pen/Closed Principle (OCP)** | Classes should be open for extension but closed for modification. | Design systems so new functionality can be added without repeatedly changing existing code. Use interfaces, inheritance, composition, or other appropriate patterns. |
+| **`L`iskov Substitution Principle (LSP)** | A derived class should be usable wherever its base class is expected without breaking functionality. | Ensure derived classes honor the expected behavior of their base classes. Avoid inheritance relationships that create unexpected behavior. |
+| **`I`nterface Segregation Principle (ISP)** | Classes should not be forced to implement functionality they do not need. | Use smaller, focused interfaces instead of large interfaces that require unrelated methods. |
+| **`D`ependency Inversion Principle (DIP)** | High-level systems should depend on abstractions rather than specific implementations. | Use interfaces or abstract classes to reduce direct dependencies between systems and make components easier to replace, test, and reuse. |
