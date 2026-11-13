@@ -71,13 +71,22 @@ Use a branch type prefix followed by a short, descriptive **noun or noun phrase*
 
 | Type | Purpose | Example |
 |---|---|---|
-| `feature/` | Develop a new feature, capability, or system | `feature/player-controller` |
-| `bug/` | Address a specific bug or issue | `bug/puzzle-reset` |
-| `experiment/` | Explore an idea or alternative implementation | `experiment/new-input-system` |
-| `refactor/` | Restructure an existing system or project architecture | `refactor/project-structure` |
-| `release/` | Prepare the project for a milestone or release | `release/prototype-rapid` |
+| `feature/` | Develop a gameplay system, mechanic, capability, or other game feature | `feature/player-controller` |
+| `level/` | Create or develop a game level, environment, or playable area | `level/forest-village` |
+| `ui/` | Develop menus, HUDs, interfaces, or other player-facing UI | `ui/inventory-menu` |
+| `audio/` | Create or integrate sound effects, music, or audio systems | `audio/footstep-system` |
+| `bug/` | Address a specific bug or unexpected behavior | `bug/puzzle-reset` |
+| `setup/` | Establish or configure project foundations, repositories, and development environments | `setup/unity-project` |
 
 Small fixes or changes that are part of an existing body of work should remain on that branch rather than creating a new branch.
+
+### Reserved and Protected Branches
+The following branch names are reserved and protected. Do not make changes directly on these branches or push commits to them. All changes must be made on a separate working branch and merged into these branches through a **Pull Request**.
+
+| Branch | Reserved For | 
+|---|---|
+| `main` or `master` | Stable, approved project version |
+| `release` | Prepared project releases and milestones | 
 
 
 ## Commit Naming Convention
