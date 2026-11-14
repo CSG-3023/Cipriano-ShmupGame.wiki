@@ -1,4 +1,4 @@
-# 🗂️ Shmup Game - Asset List
+# 🗂️ Cornered - Asset List
 
 ## Unity Packages
 
@@ -20,6 +20,46 @@
 | **Dependencies** | NA |
 | **Approval Status** | Confirmed for use in the project. |
 | **Notes** | Used to maintain a consistent, readable scene hierarchy. This is an editor organization tool, not a runtime game asset. |
+
+---
+
+| Name | Details |
+|---|---|
+| **Asset File Name** | `com.unity.ai.navigation` (AI Navigation) |
+| **Asset Image** | NA |
+| **Asset Type** | Package |
+| **Format** | Unity package (Package Manager) |
+| **Source / Origin** | Free — Unity Technologies |
+| **Creator / Composer** | Unity Technologies |
+| **URL / Reference** | https://docs.unity3d.com/Packages/com.unity.ai.navigation@latest |
+| **License / Usage Rights** | Unity Companion License |
+| **Intended Use** | NavMesh baking and NavMeshAgent pathfinding so enemies chase the player around walls. |
+| **Status** | Final |
+| **Team Member Responsible** | David Cipriano |
+| **Date Added / Updated** | November 2026 |
+| **Version Number** | NA |
+| **Dependencies** | NA |
+| **Approval Status** | Approved |
+| **Notes** | Used by `ChaseMovement` and the pickup/enemy spawn logic. |
+
+| Name | Details |
+|---|---|
+| **Asset File Name** | `com.unity.inputsystem` (Input System) |
+| **Asset Image** | NA |
+| **Asset Type** | Package |
+| **Format** | Unity package (Package Manager) |
+| **Source / Origin** | Free — Unity Technologies |
+| **Creator / Composer** | Unity Technologies |
+| **URL / Reference** | https://docs.unity3d.com/Packages/com.unity.inputsystem@latest |
+| **License / Usage Rights** | Unity Companion License |
+| **Intended Use** | Player movement, aiming, firing, reloading, and pausing through `InputSystem_Actions`. |
+| **Status** | Final |
+| **Team Member Responsible** | David Cipriano |
+| **Date Added / Updated** | November 2026 |
+| **Version Number** | NA |
+| **Dependencies** | NA |
+| **Approval Status** | Approved |
+| **Notes** | Required by the project brief. |
 
 ---
 
@@ -63,6 +103,25 @@
 | **Dependencies** | NA |
 | **Approval Status** | Approved |
 | **Notes** | Display font with a bold, comic-book aesthetic. Best suited to short headings and emphasis rather than long passages of body text. Include the OFL license with redistributed font files where required. |
+
+| Name | Details |
+|---|---|
+| **Asset File Name** | `LiberationSans SDF` (TextMesh Pro Essentials) |
+| **Asset Image** | NA |
+| **Asset Type** | Other — Typography / Font |
+| **Format** | TTF and TextMesh Pro SDF font asset |
+| **Source / Origin** | Free — included with TextMesh Pro Essential Resources |
+| **Creator / Composer** | Steve Matteson |
+| **URL / Reference** | https://github.com/liberationfonts/liberation-fonts |
+| **License / Usage Rights** | SIL Open Font License (OFL) 1.1 (license file included in `Assets/TextMesh Pro/Fonts`) |
+| **Intended Use** | In-game HUD (score, best, time, health, ammo) and End Scene text |
+| **Status** | Final |
+| **Team Member Responsible** | David Cipriano |
+| **Date Added / Updated** | November 2026 |
+| **Version Number** | NA |
+| **Dependencies** | TextMesh Pro |
+| **Approval Status** | Approved |
+| **Notes** | Default TextMesh Pro font. |
 
 ---
 
