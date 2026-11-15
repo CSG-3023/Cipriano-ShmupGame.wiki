@@ -19,13 +19,13 @@
 | **Version Number** | [v1.0.2](https://github.com/ProfessorAkram/SimpleUnityHierarchyFolder/releases/tag/v1.0.2) |
 | **Dependencies** | NA |
 | **Approval Status** | Confirmed for use in the project. |
-| **Notes** | Used to maintain a consistent, readable scene hierarchy. This is an editor organization tool, not a runtime game asset. |
+| **Notes** | Used to maintain a consistent, readable scene hierarchy. |
 
 ---
 
 | Name | Details |
 |---|---|
-| **Asset File Name** | `com.unity.ai.navigation` (AI Navigation) |
+| **Asset File Name** | `com.unity.ai.navigation` |
 | **Asset Image** | NA |
 | **Asset Type** | Package |
 | **Format** | Unity package (Package Manager) |
@@ -40,11 +40,11 @@
 | **Version Number** | NA |
 | **Dependencies** | NA |
 | **Approval Status** | Approved |
-| **Notes** | Used by `ChaseMovement` and the pickup/enemy spawn logic. |
+| **Notes** | For enemy movement navigation |
 
 | Name | Details |
 |---|---|
-| **Asset File Name** | `com.unity.inputsystem` (Input System) |
+| **Asset File Name** | `com.unity.inputsystem` |
 | **Asset Image** | NA |
 | **Asset Type** | Package |
 | **Format** | Unity package (Package Manager) |
@@ -60,68 +60,6 @@
 | **Dependencies** | NA |
 | **Approval Status** | Approved |
 | **Notes** | Required by the project brief. |
-
----
-
-
-## Font Assets
-
-| Name | Details |
-|---|---|
-| **Asset File Name** | `OpenSans-Regular.ttf` (or the appropriate weight/style filename) |
-| **Asset Image** | NA |
-| **Asset Type** | Other — Typography / Font |
-| **Format** | TTF, OTF, WOFF, WOFF2 (depending on download and use) |
-| **Source / Origin** | Free — Google Fonts |
-| **Creator / Composer** | Steve Matteson |
-| **URL / Reference** | https://fonts.google.com/specimen/Open+Sans |
-| **License / Usage Rights** | SIL Open Font License (OFL) 1.1 — free for personal and commercial use, subject to license terms |
-| **Intended Use** | Body text, menus, UI elements, buttons, instructions, and general interface typography |
-| **Status** | Final|
-| **Team Member Responsible** | Professor Akram|
-| **Date Added / Updated** | October 12, 2026 |
-| **Version Number** | NA |
-| **Dependencies** | NA |
-| **Approval Status** | Approved |
-| **Notes** | Sans-serif font designed for readability across screen sizes. Specify the exact weights used in the project, such as Regular, Medium, Semibold, or Bold. Include the OFL license with redistributed font files where required. |
-
-| Name | Details |
-|---|---|
-| **Asset File Name** | `Bangers-Regular.ttf` |
-| **Asset Image** | NA |
-| **Asset Type** | Other — Typography / Font |
-| **Format** | TTF, OTF, WOFF, WOFF2 (depending on download and use) |
-| **Source / Origin** | Free — Google Fonts |
-| **Creator / Composer** | Vernon Adams |
-| **URL / Reference** | https://fonts.google.com/specimen/Bangers |
-| **License / Usage Rights** | SIL Open Font License (OFL) 1.1 — free for personal and commercial use, subject to license terms |
-| **Intended Use** | Game titles, headings, comic-style text, callouts, badges, and prominent UI labels |
-| **Status** | Final |
-| **Team Member Responsible** | Professor Akram |
-| **Date Added / Updated** | October 12, 2026 |
-| **Version Number** | NA |
-| **Dependencies** | NA |
-| **Approval Status** | Approved |
-| **Notes** | Display font with a bold, comic-book aesthetic. Best suited to short headings and emphasis rather than long passages of body text. Include the OFL license with redistributed font files where required. |
-
-| Name | Details |
-|---|---|
-| **Asset File Name** | `LiberationSans SDF` (TextMesh Pro Essentials) |
-| **Asset Image** | NA |
-| **Asset Type** | Other — Typography / Font |
-| **Format** | TTF and TextMesh Pro SDF font asset |
-| **Source / Origin** | Free — included with TextMesh Pro Essential Resources |
-| **Creator / Composer** | Steve Matteson |
-| **URL / Reference** | https://github.com/liberationfonts/liberation-fonts |
-| **License / Usage Rights** | SIL Open Font License (OFL) 1.1 (license file included in `Assets/TextMesh Pro/Fonts`) |
-| **Intended Use** | In-game HUD (score, best, time, health, ammo) and End Scene text |
-| **Status** | Final |
-| **Team Member Responsible** | David Cipriano |
-| **Date Added / Updated** | November 2026 |
-| **Version Number** | NA |
-| **Dependencies** | TextMesh Pro |
-| **Approval Status** | Approved |
-| **Notes** | Default TextMesh Pro font. |
 
 ---
 
