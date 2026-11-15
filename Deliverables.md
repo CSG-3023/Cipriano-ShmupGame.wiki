@@ -14,7 +14,7 @@ This page tracks the required deliverables for the current production milestone.
 
 | Deliverable | Status | Location |
 |---|---|---|
-| Playable WebGL Build | Complete | [itch.io page](ADD-ITCH-LINK-HERE) |
+| Playable WebGL Build | Complete | [itch.io page](https://liquid-hours-studio.itch.io/cornered) |
 | Source Code Repository | Complete | [Cipriano-ShmupGame](https://github.com/tetriseC/Cipriano-ShmupGame) |
 | Project Wiki | Complete | This wiki |
 | Class Diagram | Complete | [Class Diagram](Class-Diagram) |
